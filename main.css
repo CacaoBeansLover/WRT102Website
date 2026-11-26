@@ -1,0 +1,46 @@
+
+html {
+    background-image: url("images/html.jpg");
+    background-size: cover;
+}
+
+
+body {
+    background-color: #FFFDD0;
+    border-style: groove;
+    border-color: khaki;
+}
+
+details {
+    border-style: solid;
+    text-align:center
+}
+
+h1,h2,h3 {
+    text-align:center
+}
+
+p {
+    font-family: sans-serif;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.index {
+    display:block;
+    margin:auto;
+}
+
+.arg1 {
+    margin-left: 20%;
+}
+
+.cite{
+    font-family: sans-serif;
+    padding-left: 36px;
+    text-indent: -36px;
+}
+
+ul,li {
+    font-family: sans-serif;
+}
